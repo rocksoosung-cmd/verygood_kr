@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>통신사별 스마트폰 소액결제 한도 및 정책 해결 위키 (SKT·KT·LGU+) | 참조은상품권</title>
+<meta name="description" content="스마트폰 모바일 소액결제(소결) 월간 한도 100만 원 기준과 통신사별(SKT, KT, LGU+) 한도 변경 방법, 다날·KG모빌리언스 정책 코드 오류 원인과 해결 가이드를 정리했습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://참조은티켓.kr/micropayment">
+<link rel="icon" href="assets/images/favicon-16x16.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="참조은상품권 디지털 위키">
+<meta property="og:title" content="통신사별 스마트폰 소액결제 한도 및 정책 해결 위키 | 참조은상품권">
+<meta property="og:description" content="SKT·KT·LGU+ 소액결제한도 조회·변경 및 결제 대행사 정책 코드 해결 방법 총정리.">
+<meta property="og:image" content="https://참조은티켓.kr/assets/images/2통신사별 스마트폰 소액결제 한도 및 정책 해결 위키.jpg">
+<meta property="og:url" content="https://참조은티켓.kr/micropayment">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "참조은상품권 위키 홈", "item": "https://참조은티켓.kr/" },
+        { "@type": "ListItem", "position": 2, "name": "스마트폰 소액결제 한도 및 정책 위키", "item": "https://참조은티켓.kr/micropayment" }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "통신사별 스마트폰 소액결제 한도 및 정책 코드 해결 가이드",
+      "image": "https://참조은티켓.kr/assets/images/2통신사별 스마트폰 소액결제 한도 및 정책 해결 위키.jpg",
+      "datePublished": "2026-12-06T02:00:00+09:00",
+      "dateModified": "2026-12-06T02:00:00+09:00",
+      "author": { "@type": "Organization", "name": "참조은상품권", "url": "https://참조은티켓.kr/" },
+      "publisher": { "@type": "Organization", "name": "참조은상품권" },
+      "mainEntityOfPage": "https://참조은티켓.kr/micropayment"
+    }
+  ]
+}
+</script>
+
+<style>
+  :root { --bg: #f4f7f6; --surface: #ffffff; --line: #dce5e2; --text-main: #132a24; --text-muted: #4b635c; --primary: #0f766e; --primary-tint: #f0fdfa; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { overflow-x: hidden; }
+  body { background: var(--bg); color: var(--text-main); font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', sans-serif; line-height: 1.75; padding-bottom: calc(82px + env(safe-area-inset-bottom)); word-break: keep-all; overflow-x: hidden; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { width: min(980px, calc(100% - 28px)); margin: 0 auto; }
+  .wiki-header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 100; }
+  .header-in { height: 60px; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 18px; font-weight: 900; color: var(--primary); white-space: nowrap; }
+  .pc-nav { display: flex; gap: 16px; font-size: 14px; font-weight: 700; color: var(--text-muted); }
+  .pc-nav a.active, .pc-nav a:hover { color: var(--primary); }
+  .mob-nav { display: none; overflow-x: auto; white-space: nowrap; border-top: 1px solid #edf2f0; padding: 8px 14px; gap: 8px; scrollbar-width: none; }
+  .mob-nav::-webkit-scrollbar { display: none; }
+  .mob-nav a { display: inline-block; font-size: 12.5px; font-weight: 700; color: var(--text-muted); background: #f8faf9; border: 1px solid var(--line); padding: 5px 11px; border-radius: 999px; }
+  .mob-nav a.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .sub-hero { padding: 40px 0; background: linear-gradient(180deg, #e6f7f4 0%, var(--bg) 100%); border-bottom: 1px solid var(--line); }
+  .sub-hero-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 28px; align-items: center; }
+  .breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+  .wiki-badge { display: inline-block; font-size: 11.5px; font-weight: 800; background: #fff; color: var(--primary); border: 1px solid #99f6e4; padding: 3px 10px; border-radius: 999px; margin-bottom: 12px; }
+  .sub-hero h1 { font-size: clamp(23px, 3.4vw, 35px); font-weight: 900; line-height: 1.3; margin-bottom: 12px; }
+  .sub-hero p { font-size: 15px; color: var(--text-muted); }
+  .sub-hero-fig img { width: 100%; max-width: 270px; aspect-ratio: 1/1; object-fit: cover; border-radius: 18px; box-shadow: 0 12px 28px rgba(15, 118, 110, 0.14); border: 2px solid #fff; display: block; margin-left: auto; }
+  .content { padding: 38px 0; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+  .card h2 { font-size: 19.5px; font-weight: 850; margin-bottom: 12px; color: var(--text-main); }
+  .card p { font-size: 14.5px; color: #2d423c; margin-bottom: 12px; }
+  .card ul { margin: 10px 0 14px 20px; font-size: 14px; color: #2d423c; }
+  .card li { margin-bottom: 8px; }
+  .table-hint { display: none; font-size: 12px; color: var(--text-muted); text-align: right; margin-bottom: 6px; }
+  .table-box { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; margin: 14px 0; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 13.5px; }
+  th, td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+  thead { background: #f1f7f5; }
+  .tip { background: var(--primary-tint); border-left: 4px solid var(--primary); padding: 15px 18px; border-radius: 10px; font-size: 13.5px; color: #115e59; margin-top: 14px; }
+  .silo-box { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-top: 24px; }
+  .silo-box h3 { font-size: 16px; font-weight: 800; margin-bottom: 12px; }
+  .silo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .silo-grid a { background: #f8faf9; border: 1px solid var(--line); padding: 12px; border-radius: 10px; font-size: 13.5px; font-weight: 700; text-align: center; transition: 0.15s; }
+  .silo-grid a:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-tint); }
+  .bottom-cta { position: fixed; bottom: 0; left: 0; right: 0; height: calc(66px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: #fff; display: flex; z-index: 9999; border-top: 1px solid var(--line); box-shadow: 0 -3px 14px rgba(0,0,0,0.07); }
+  .cta-item { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.25; padding: 6px 4px; }
+  .cta-item .c-main { font-size: 14.5px; font-weight: 900; white-space: nowrap; }
+  .cta-item .c-sub { font-size: 11.5px; font-weight: 700; opacity: 0.92; white-space: nowrap; margin-top: 2px; }
+  .cta-tel { background: var(--primary); color: #fff; }
+  .cta-sms { background: #fef3c7; color: #78350f; border-left: 1px solid #fde68a; }
+  @media (max-width: 768px) {
+    .pc-nav { display: none; }
+    .mob-nav { display: flex; }
+    .sub-hero { padding: 28px 0; }
+    .sub-hero-grid { grid-template-columns: 1fr; text-align: center; gap: 20px; }
+    .sub-hero-fig img { max-width: 220px; margin: 0 auto; }
+    .card, .silo-box { padding: 20px 18px; }
+    .silo-grid { grid-template-columns: 1fr; }
+    .table-hint { display: block; }
+  }
+</style>
+</head>
+<body>
+<header class="wiki-header">
+  <div class="wrap header-in">
+    <a href="/" class="logo">참조은상품권 위키</a>
+    <nav class="pc-nav">
+      <a href="/micropayment" class="active">소액결제 한도</a>
+      <a href="/content-fee">정보이용료·구글결제</a>
+      <a href="/voucher-wiki">상품권 시세표</a>
+      <a href="/game-items">게임 아이템 결제</a>
+      <a href="/card-guide">신용카드 기준</a>
+      <a href="/faq">FAQ</a>
+    </nav>
+  </div>
+  <nav class="mob-nav" aria-label="위키 카테고리 이동">
+    <a href="/">위키 홈</a>
+    <a href="/micropayment" class="active">소액결제한도</a>
+    <a href="/content-fee">정보이용료·구글·앱스토어</a>
+    <a href="/voucher-wiki">상품권 시세표</a>
+    <a href="/game-items">리니지M·한게임섯다</a>
+    <a href="/card-guide">신용카드 한도</a>
+    <a href="/faq">FAQ</a>
+  </nav>
+</header>
+
+<section class="sub-hero">
+  <div class="wrap sub-hero-grid">
+    <div>
+      <div class="breadcrumb"><a href="/">참조은상품권 위키 홈</a> &gt; 스마트폰 소액결제 한도 위키</div>
+      <span class="wiki-badge">✓ SKT · KT · LGU+ 모바일 소결 백과</span>
+      <h1>통신사별 스마트폰 소액결제 한도 및<br>정책 오류 해결 가이드</h1>
+      <p>휴대폰 번호 인증만으로 간편하게 이용하는 모바일 소액결제(소결) 한도 설정과 결제 대행사 정책 코드 원인을 정리했습니다.</p>
+    </div>
+    <figure class="sub-hero-fig">
+      <img src="assets/images/2통신사별 스마트폰 소액결제 한도 및 정책 해결 위키.jpg" alt="통신사별 스마트폰 소액결제 한도 및 정책 해결 위키" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<main class="content">
+  <div class="wrap">
+    <article class="card">
+      <h2>1. 통신사별 스마트폰 소액결제한도 기준 및 조회 경로</h2>
+      <p><strong>스마트폰 소액결제(소결)</strong>는 별도의 신용카드나 계좌 이체 없이 본인 명의 휴대폰 번호와 SMS 인증번호만으로 온라인 상품권 및 디지털 콘텐츠를 결제하고, 익월 통신요금에 합산하여 납부하는 서비스입니다. <a href="/" style="color:#0f766e; font-weight:700;">참조은상품권</a> 위키에서 정리한 통신 3사 기준 한도는 다음과 같습니다.</p>
+      <p class="table-hint">← 표를 좌우로 밀어서 전체 내용을 확인하세요 →</p>
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>통신사</th>
+              <th>월간 최대 소액결제한도</th>
+              <th>한도 조회 및 변경 앱 경로</th>
+              <th>한도 초기화 시점</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SK텔레콤 (SKT)</strong></td>
+              <td>월 최대 100만 원</td>
+              <td>T월드 앱 &gt; 메뉴 &gt; 나의 요금 &gt; 휴대폰 결제/콘텐츠이용료</td>
+              <td>매월 1일 00시 자동 초기화</td>
+            </tr>
+            <tr>
+              <td><strong>KT</strong></td>
+              <td>월 최대 100만 원</td>
+              <td>마이케이티 앱 &gt; 마이 &gt; 요금/서비스 &gt; 소액결제 내역·한도</td>
+              <td>매월 1일 00시 자동 초기화</td>
+            </tr>
+            <tr>
+              <td><strong>LG유플러스 (LGU+)</strong></td>
+              <td>월 최대 100만 원</td>
+              <td>당신의 U+ 앱 &gt; 내 정보 &gt; 휴대폰 결제 한도 변경</td>
+              <td>매월 1일 00시 자동 초기화</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tip">
+        <strong>💡 알뜰폰(MVNO) 이용자 안내:</strong> SKT·KT·LGU+ 망을 사용하는 알뜰폰 회선도 통신사 고객센터 앱 또는 전용 고객센터를 통해 월간 소액결제 한도(통상 30만~100만 원) 설정 및 차단이 가능합니다.
+      </div>
+    </article>
+
+    <article class="card">
+      <h2>2. 모바일 소액결제 승인 거절(정책 코드) 주요 원인 4가지</h2>
+      <p>통신사 잔여한도가 남아 있더라도 다날, KG모빌리언스, 갤럭시아머니트리 등 결제 대행사(PG) 자체 심사 기준에 따라 일시적으로 결제가 제한될 수 있습니다.</p>
+      <ul>
+        <li><strong>신규 개통 및 번호이동 직후 (코드 50·432 등):</strong> 휴대폰 신규 개통 또는 통신사 이동 후 1~3개월 이내에는 통신사 및 PG사 리스크 관리 정책에 따라 월 결제 한도가 10만~30만 원 수준으로 제한됩니다.</li>
+        <li><strong>통신요금 미납 또는 연체 이력 (코드 414·605 등):</strong> 당월 또는 전월 휴대폰 요금이 미납된 상태에서는 소액결제 승인이 전면 차단됩니다. 요금 완납 후 1~2일 내 자동으로 정상 복구됩니다.</li>
+        <li><strong>환금성 상품권 월간 한도 초과:</strong> 일반 쇼핑 결제 한도와 별도로 모바일 상품권·기프티콘 카테고리에 적용되는 PG사별 월간 구매 한도를 모두 소진한 경우입니다.</li>
+        <li><strong>1회·1일 결제 한도 축소 설정:</strong> 통신사 앱 보안 설정에서 '1회 결제 한도'가 낮게 설정되어 있으면 고액 상품권 결제가 거절되므로 앱에서 1회 한도를 상향 조정해야 합니다.</li>
+      </ul>
+    </article>
+
+    <nav class="silo-box" aria-label="관련 위키 탐색">
+      <h3>참조은상품권 디지털 위키 다른 문서 보기</h3>
+      <div class="silo-grid">
+        <a href="/">참조은상품권 위키 홈</a>
+        <a href="/content-fee">구글·앱스토어 정보이용료 한도</a>
+        <a href="/voucher-wiki">모바일 상품권 매입·교환 시세표</a>
+        <a href="/game-items">리니지M·한게임섯다 결제 가이드</a>
+        <a href="/card-guide">신용카드 잔여한도 결제 기준</a>
+        <a href="/faq">소액결제·상품권 종합 FAQ</a>
+      </div>
+    </nav>
+  </div>
+</main>
+
+<footer style="text-align:center; padding: 36px 16px 60px; background:#fff; font-size:13px; color:#4b635c; border-top:1px solid #dce5e2;">
+  <p><strong style="color:#132a24;">참조은상품권 · 참조은티켓.kr 공식 디지털 위키</strong></p>
+  <p style="margin-top:6px;">365일 24시간 실시간 상담 · 전화 및 문자 문의: 010-3202-2080</p>
+</footer>
+
+<div class="bottom-cta">
+  <a href="tel:010-3202-2080" class="cta-item cta-tel">
+    <span class="c-main">📞 전화 상담 바로가기</span>
+    <span class="c-sub">010-3202-2080</span>
+  </a>
+  <a href="sms:010-3202-2080" class="cta-item cta-sms">
+    <span class="c-main">✉️ 문자 상담 보내기</span>
+    <span class="c-sub">24시 빠른 시세·한도 문의</span>
+  </a>
+</div>
+</body>
+</html>

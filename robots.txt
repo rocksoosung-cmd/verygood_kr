@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://참조은티켓.kr/sitemap.xml
